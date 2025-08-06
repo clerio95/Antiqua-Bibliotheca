@@ -1,0 +1,32 @@
+directories:
+  output: dist
+  buildResources: build
+appId: com.bibliotheca.antiqua
+productName: Bibliotheca Antiqua
+files:
+  - filter:
+      - main.js
+      - renderer/**/*
+      - assets/**/*
+win:
+  target:
+    - target: portable
+      arch:
+        - x64
+  publisherName: clerio95
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  allowElevation: false
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Bibliotheca Antiqua
+  uninstallDisplayName: Bibliotheca Antiqua
+  license: LICENSE
+  installerIcon: assets/icon.ico
+  uninstallerIcon: assets/icon.ico
+  installerHeaderIcon: assets/icon.ico
+  deleteAppDataOnUninstall: false
+  runAfterFinish: true
+  artifactName: ${productName}-Setup-${version}.${ext}
+electronVersion: 28.3.3

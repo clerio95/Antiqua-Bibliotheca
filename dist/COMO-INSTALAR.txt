@@ -1,0 +1,67 @@
+BIBLIOTHECA ANTIQUA - GUIA DE INSTALAÇÃO
+========================================
+
+Desenvolvido por: clerio95
+GitHub: https://github.com/clerio95/bibliotheca-antiqua
+Versão: 1.0.0
+
+OPÇÕES DE INSTALAÇÃO DISPONÍVEIS:
+=================================
+
+📦 OPÇÃO 1 - INSTALADOR AUTOMÁTICO (RECOMENDADO)
+------------------------------------------------
+Arquivo: Bibliotheca-Antiqua-Installer-v1.0.0.zip
+
+1. Extraia o arquivo ZIP
+2. Execute "Bibliotheca-Antiqua-Installer.bat"
+3. Siga as instruções na tela
+4. O instalador criará atalhos automaticamente
+
+Inclui:
+✓ Instalador automático com interface
+✓ Criação de atalhos (Desktop + Menu Iniciar)
+✓ Desinstalador incluído
+✓ Escolha do diretório de instalação
+
+📱 OPÇÃO 2 - VERSÃO PORTÁVEL
+-----------------------------
+Arquivo: Bibliotheca-Antiqua-Portable-v1.0.0.zip
+
+1. Extraia o arquivo ZIP para qualquer pasta
+2. Execute "bibliotheca-antiqua.exe"
+3. Não requer instalação
+
+Inclui:
+✓ Aplicação completa e portável
+✓ Scripts de execução facilitados
+✓ Documentação completa
+✓ Desinstalador manual
+
+REQUISITOS DO SISTEMA:
+=====================
+- Windows 7 ou superior (64-bit)
+- Não requer privilégios de administrador
+- Aproximadamente 200MB de espaço livre
+
+ARQUIVOS INCLUÍDOS:
+==================
+📁 bibliotheca-antiqua-win32-x64/        (Aplicação completa)
+📄 Bibliotheca-Antiqua-Installer.bat     (Instalador automático)
+📄 INSTALADOR-README.txt                 (Instruções detalhadas)
+📄 COMO-INSTALAR.txt                     (Este arquivo)
+
+SUPORTE E DOCUMENTAÇÃO:
+=======================
+- Repositório: https://github.com/clerio95/bibliotheca-antiqua
+- Issues: https://github.com/clerio95/bibliotheca-antiqua/issues
+- Licença: MIT
+
+PRIMEIRA EXECUÇÃO:
+==================
+Após a instalação, a aplicação estará disponível:
+- No Desktop (se criou atalho)
+- No Menu Iniciar
+- Na pasta de instalação escolhida
+
+Obrigado por usar Bibliotheca Antiqua!
+Desenvolvido com ❤️ por clerio95
